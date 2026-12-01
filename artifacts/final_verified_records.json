@@ -1,0 +1,269 @@
+{
+  "generated_at": "2026-12-02",
+  "ddp_records_count": 5,
+  "ddp_records": [
+    {
+      "degree": 20,
+      "D": 3,
+      "q": 4,
+      "s": 3,
+      "rho": 5,
+      "controller_order": 44,
+      "controller_desc": "4-vertex lift over Z_11",
+      "method": "Odd-rho rank-1 universal GF(4)^3 chart + C_44",
+      "N_prev_literature": 2394,
+      "N_prev_best": 2796,
+      "prev_live_source": "Rajiv (Oct 2026)",
+      "N_new": 2816,
+      "diff": 20,
+      "pct_gain": 0.72,
+      "pct_gain_over_literature": 17.63,
+      "explicit_bfs_verified": true,
+      "explicit_bfs_pairs": 7929856,
+      "exact_diameter": 3
+    },
+    {
+      "degree": 16,
+      "D": 5,
+      "q": 4,
+      "s": 5,
+      "rho": 4,
+      "controller_order": 168,
+      "controller_desc": "4-vertex lift over Z_7 |x_4 Z_6",
+      "method": "Universal GF(4)^5 chart + C_168",
+      "N_prev_literature": 147456,
+      "N_prev_best": 159744,
+      "prev_live_source": "Yugeswardeenoo (Nov 2026)",
+      "N_new": 172032,
+      "diff": 12288,
+      "pct_gain": 7.69,
+      "pct_gain_over_literature": 16.67,
+      "explicit_bfs_verified": true,
+      "explicit_bfs_pairs": 29595009024,
+      "exact_diameter": 5
+    },
+    {
+      "degree": 17,
+      "D": 5,
+      "q": 4,
+      "s": 5,
+      "rho": 5,
+      "controller_order": 168,
+      "controller_desc": "C_168 + passive Klein 1-factor",
+      "method": "Strictly 17-regular passive Klein extension of G(16, 5)",
+      "N_prev_literature": 133144,
+      "N_prev_best": 167680,
+      "prev_live_source": "Badaoui & Vaughan (Nov 2026)",
+      "N_new": 172032,
+      "diff": 4352,
+      "pct_gain": 2.6,
+      "pct_gain_over_literature": 29.21,
+      "explicit_bfs_verified": true,
+      "explicit_bfs_pairs": 29595009024,
+      "exact_diameter": 5
+    },
+    {
+      "degree": 18,
+      "D": 5,
+      "q": 3,
+      "s": 5,
+      "rho": 6,
+      "controller_order": 840,
+      "controller_desc": "Cay(PSL_2(7) x Z_5, S)",
+      "method": "Non-universal GF(3)^5 W_ctrl chart (2,978/3,750 words) + PSL_2(7) x Z_5",
+      "N_prev_literature": 171828,
+      "N_prev_best": 197316,
+      "prev_live_source": "Rajiv (Sep 2026)",
+      "N_new": 204120,
+      "diff": 6804,
+      "pct_gain": 3.45,
+      "pct_gain_over_literature": 18.79,
+      "explicit_bfs_verified": true,
+      "explicit_bfs_pairs": 41664974400,
+      "exact_diameter": 5
+    },
+    {
+      "degree": 20,
+      "D": 5,
+      "q": 5,
+      "s": 5,
+      "rho": 4,
+      "controller_order": 168,
+      "controller_desc": "4-vertex lift over Z_7 |x_4 Z_6",
+      "method": "Universal GF(5)^5 chart + C_168",
+      "N_prev_literature": 281820,
+      "N_prev_best": 450000,
+      "prev_live_source": "Rajiv (Aug 2026)",
+      "N_new": 525000,
+      "diff": 75000,
+      "pct_gain": 16.67,
+      "pct_gain_over_literature": 86.29,
+      "explicit_bfs_verified": true,
+      "explicit_bfs_pairs": 275625000000,
+      "exact_diameter": 5
+    }
+  ],
+  "structural_witnesses_count": 3,
+  "structural_witnesses": [
+    {
+      "degree": 18,
+      "D": 3,
+      "N": 1836,
+      "bfs_pairs": 3370896,
+      "role": "rho=6 > q+1=4 W_ctrl witness (130/150 words; exceeds PolarStar 1,830; live polarity-quotient record 2,340)"
+    },
+    {
+      "degree": 12,
+      "D": 5,
+      "N": 40824,
+      "bfs_pairs": 1666598976,
+      "role": "C_168 over GF(3)^5 (exceeds Mizuno June 2026 34,992 and Comellas Jan 2026 29,621; live Nov 2026 record 42,352)"
+    },
+    {
+      "degree": 15,
+      "D": 5,
+      "N": 83106,
+      "bfs_pairs": 6906607236,
+      "role": "Odd-rho=5 rank-1 quasi-involution + W_ctrl witness (1,120/1,280 words; exceeds Comellas Jan 2026 77,520; live Nov 2026 record 103,434)"
+    }
+  ],
+  "total_explicit_bfs_pairs": 385064499412,
+  "integral_charts_count": 5,
+  "integral_charts": [
+    {
+      "name": "int_B4_rho3_D4",
+      "s": 4,
+      "rho": 3,
+      "sinv": [
+        1,
+        0,
+        2
+      ],
+      "num_reduced_words": 24,
+      "holonomy_order": 48,
+      "bad_primes": [
+        2
+      ],
+      "min_abs_det": 4,
+      "max_abs_det": 32,
+      "lcm_abs_det": 32
+    },
+    {
+      "name": "int_B5_rho3_D5",
+      "s": 5,
+      "rho": 3,
+      "sinv": [
+        1,
+        0,
+        2
+      ],
+      "num_reduced_words": 48,
+      "holonomy_order": 320,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "min_abs_det": 1,
+      "max_abs_det": 64,
+      "lcm_abs_det": 960
+    },
+    {
+      "name": "int_B6_rho3_D6",
+      "s": 6,
+      "rho": 3,
+      "sinv": [
+        1,
+        0,
+        2
+      ],
+      "num_reduced_words": 96,
+      "holonomy_order": 23040,
+      "bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17
+      ],
+      "min_abs_det": 2,
+      "max_abs_det": 102,
+      "lcm_abs_det": 2827440
+    },
+    {
+      "name": "int_B4_rho4_D4",
+      "s": 4,
+      "rho": 4,
+      "sinv": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "num_reduced_words": 108,
+      "holonomy_order": 64,
+      "bad_primes": [
+        2,
+        3,
+        5
+      ],
+      "min_abs_det": 1,
+      "max_abs_det": 32,
+      "lcm_abs_det": 480
+    },
+    {
+      "name": "int_B5_rho4_D5",
+      "s": 5,
+      "rho": 4,
+      "sinv": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "num_reduced_words": 324,
+      "holonomy_order": 1920,
+      "bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        53,
+        59,
+        73,
+        79,
+        89,
+        101,
+        107,
+        109
+      ],
+      "min_abs_det": 1,
+      "max_abs_det": 216,
+      "lcm_abs_det": 1495927995507034871306922819569347200
+    }
+  ],
+  "f2_s3_rho4_exhaustive": {
+    "q": 2,
+    "s": 3,
+    "rho": 4,
+    "total_reduced_words": 36,
+    "gl3_2_normalized_charts": 3161088,
+    "total_charts": 22127616,
+    "global_min_singular_r0": 8,
+    "global_min_singular_rank1": 8,
+    "zero_sum_analytic_lower_bound": 12
+  },
+  "lean4_verified_declarations": 15,
+  "elapsed_sec": 91.44
+}

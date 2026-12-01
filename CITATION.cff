@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or the verified route-chart degree-diameter certificates, please cite it as below."
+authors:
+  - family-names: "Hashimoto"
+    given-names: "Katsutoshi"
+    orcid: "https://orcid.org/0009-0009-8292-5085"
+    affiliation: "Independent Researcher, Kyoto, Japan"
+title: "Lean 4 Formal Verification of Generalized Route-Chart Lifts, Algebraic Universality Obstructions, and Infinite Families for the Degree-Diameter Problem"
+version: 1.0.0
+url: "https://github.com/ramuza0113-sketch/route-chart-ddp-lean4"
+date-released: 2026-12-02
+license: MIT

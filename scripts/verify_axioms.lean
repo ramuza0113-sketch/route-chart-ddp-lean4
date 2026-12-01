@@ -1,0 +1,17 @@
+import RouteChartDdp
+
+#print axioms RouteChartDdp.liftAdj_irrefl
+#print axioms RouteChartDdp.evalPort_injective
+#print axioms RouteChartDdp.liftAdj_symm
+#print axioms RouteChartDdp.rank_one_perturbation_of_line_bundle_symm
+#print axioms RouteChartDdp.liftAdj_symm_iff_symmetricChartData
+#print axioms RouteChartDdp.diameter_le_of_controllable_subset
+#print axioms RouteChartDdp.isControllableWord_iff_isUnit_det
+#print axioms RouteChartDdp.abelian_commutator_obstruction
+#print axioms RouteChartDdp.char2_zero_sum_parity_obstruction
+#print axioms RouteChartDdp.rank1_quasi_involution_order_four_char2
+#print axioms RouteChartDdp.int_chart_controllable_zmod
+#print axioms RouteChartDdp.prodChart_controllable
+#print axioms RouteChartDdp.cayley_semidirect_isomorphism
+#print axioms RouteChartDdp.chartIntB4Rho3_zmod_universal
+#print axioms RouteChartDdp.infinite_family_odd_moduli_diameter_four

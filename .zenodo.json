@@ -1,0 +1,25 @@
+{
+  "title": "Lean 4 Formal Verification of Generalized Route-Chart Lifts, Algebraic Universality Obstructions, and Infinite Families for the Degree-Diameter Problem",
+  "description": "Complete pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization (15 audited declarations, zero sorry, zero native_decide, zero custom axioms) and standalone C++/Python all-pairs BFS verification suite accompanying 'Generalized Route-Chart Lifts, Algebraic Universality Obstructions, and Infinite Families for the Degree-Diameter Problem', establishing infinite hyperoctahedral route-chart families and five strictly Delta-regular world-record lower bounds on N(Delta, D) as of December 2026: N(20, 3) >= 2,816, N(16, 5) >= 172,032, N(17, 5) >= 172,032, N(18, 5) >= 204,120, and N(20, 5) >= 525,000.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hashimoto, Katsutoshi",
+      "affiliation": "Independent Researcher, Kyoto, Japan",
+      "orcid": "0009-0009-8292-5085"
+    }
+  ],
+  "keywords": [
+    "degree-diameter problem",
+    "Moore bound",
+    "route-chart lifts",
+    "voltage graphs",
+    "affine control systems",
+    "hyperoctahedral group",
+    "Cayley graphs",
+    "formal verification",
+    "Lean 4",
+    "Mathlib"
+  ]
+}
