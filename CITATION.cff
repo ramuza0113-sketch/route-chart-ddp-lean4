@@ -7,6 +7,7 @@ authors:
     affiliation: "Independent Researcher, Kyoto, Japan"
 title: "Lean 4 Formal Verification of Generalized Route-Chart Lifts, Algebraic Universality Obstructions, and Infinite Families for the Degree-Diameter Problem"
 version: 1.0.0
+doi: 10.5281/zenodo.24732795
 url: "https://github.com/ramuza0113-sketch/route-chart-ddp-lean4"
 date-released: 2026-12-02
 license: MIT

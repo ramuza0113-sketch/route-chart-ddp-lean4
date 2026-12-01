@@ -3,7 +3,9 @@
 Pure-kernel `Lean 4` (`v4.35.0` + `Mathlib v4.35.0`) formalization and standalone CPU/C++ all-pairs BFS verification suite accompanying:
 
 > **Generalized Route-Chart Lifts, Algebraic Universality Obstructions, and Infinite Families for the Degree--Diameter Problem**  
-> Katsutoshi Hashimoto (Independent Researcher, Kyoto, Japan; ORCID `0009-0009-8292-5085`)
+> Katsutoshi Hashimoto (Independent Researcher, Kyoto, Japan; ORCID `0009-0009-8292-5085`)  
+> - **Preprint DOI (Zenodo)**: [`10.5281/zenodo.24732729`](https://doi.org/10.5281/zenodo.24732729)  
+> - **Lean 4 Software & Certificate Archive DOI (Zenodo)**: [`10.5281/zenodo.24732795`](https://doi.org/10.5281/zenodo.24732795) (Concept DOI: [`10.5281/zenodo.24732794`](https://doi.org/10.5281/zenodo.24732794))
 
 ---
 
